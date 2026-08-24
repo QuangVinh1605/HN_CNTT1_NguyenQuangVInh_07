@@ -1,0 +1,8 @@
+openai:
+  api-key: ${AI_API_KEY:}
+
+database:
+  host: ${DB_HOST}
+  username: ${DB_USERNAME}
+  password: ${DB_PASSWORD}
+
